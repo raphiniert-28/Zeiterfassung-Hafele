@@ -1,5 +1,5 @@
 // Offline-Speicher der App. Bei jeder Änderung an der App die Versionsnummer erhöhen.
-const CACHE = 'zeiten-v1';
+const CACHE = 'zeiten-v4';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {
